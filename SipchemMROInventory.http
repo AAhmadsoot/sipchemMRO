@@ -1,0 +1,6 @@
+@SipchemMROInventory_HostAddress = http://localhost:5074
+
+GET {{SipchemMROInventory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
